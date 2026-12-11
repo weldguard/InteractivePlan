@@ -4,3 +4,8 @@ GET {{InteractivePlan_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+GET {{InteractivePlan_HostAddress}}/gaugepoints/
+Accept: application/json
+
+###
