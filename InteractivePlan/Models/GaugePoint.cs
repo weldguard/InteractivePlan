@@ -3,8 +3,9 @@
     public class GaugePoint
     {
         public int Id { get; set; }
-        public int X { get; set; }
-        public int Y { get; set; }
-        public GaugeState State { set; get; }
+        public string Name { get; set; } = string.Empty;
+        public double X { get; set; }
+        public double Y { get; set; }
+        public GaugeState State { get; set; }
     }
 }
