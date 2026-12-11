@@ -1,4 +1,4 @@
-﻿namespace InteractivePlan
+﻿namespace InteractivePlan.Models
 {
     public enum GaugeState
     {
