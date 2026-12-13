@@ -11,6 +11,12 @@ namespace InteractivePlan.Services
                 new GaugePoint() { Id = 3 , Name = "C-78", State = GaugeState.Tested, X = 0.9, Y = 0.6},
             };
 
+        private int _nextId;
+
+        public GaugePointService()
+        {
+            _nextId = _points.Count == 0 ? 1 : _points.Max(p => p.Id) + 1;
+        }
 
         public List<GaugePoint> GetAll()
         {
@@ -19,7 +25,7 @@ namespace InteractivePlan.Services
 
         public void Add(GaugePointDto dto)
         {
-            _points.Add(new GaugePoint { Name = dto.Name, State = dto.State, X = dto.X, Y = dto.Y, Id = _points.Count + 1 });
+            _points.Add(new GaugePoint { Name = dto.Name, State = dto.State, X = dto.X, Y = dto.Y, Id = _nextId++});
         }
     }
 }
