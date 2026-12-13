@@ -4,3 +4,13 @@ GET {{InteractivePlan_HostAddress}}/gaugepoints/
 Accept: application/json
 
 ###
+
+POST {{InteractivePlan_HostAddress}}/gaugepoints
+Content-Type: application/json
+
+{
+  "name": "P-99",
+  "x": 0.35,
+  "y": 0.65,
+  "state": 0
+}

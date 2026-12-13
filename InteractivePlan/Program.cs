@@ -1,4 +1,6 @@
 
+using InteractivePlan.Services;
+
 namespace InteractivePlan
 {
     public class Program
@@ -12,6 +14,8 @@ namespace InteractivePlan
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
+
+            builder.Services.AddSingleton<GaugePointService>();
 
             var app = builder.Build();
 
